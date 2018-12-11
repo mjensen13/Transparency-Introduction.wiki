@@ -41,5 +41,5 @@ Participating local entities include:
 
 * Counties
 * Municipalities (cities, towns, and metro townships) ([*UC 10-1-104(5)*](https://le.utah.gov/xcode/Title10/Chapter1/10-1-S104.html?v=C10-1-S104_2015051220150512) governments)
-
+    + Cities, towns, and metro townships.
 * Local districts ([**]() governments)
