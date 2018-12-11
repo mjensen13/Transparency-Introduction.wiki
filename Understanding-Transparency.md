@@ -11,12 +11,12 @@ The Utah Public Finance Website, commonly called "Transparency," is authorized b
 
 Governments required to report public financial information to Transparency are called "participating entities" and fit into one of three entity categories: state, independent, and local.
 
-Participating state entities include ([*UC 63A-3-401(5)*](https://le.utah.gov/xcode/Title63A/Chapter3/63A-3-S401.html?v=C63A-3-S401_2018050820180508)):
+Participating state entities include: ([*UC 63A-3-401(5)*](https://le.utah.gov/xcode/Title63A/Chapter3/63A-3-S401.html?v=C63A-3-S401_2018050820180508))
 
 * "The state of Utah, including its executive, legislative, and judicial branches, its departments, divisions, agencies, boards, commissions, councils, committees, and institutions."
 * Entities that would be considered a component unit of the participating state entities listed above, as determined by the Governmental Accounting Standards Board.
 
-Participating independent entities include ([*UC 63A-3-401(3)*](https://le.utah.gov/xcode/Title63A/Chapter3/63A-3-S401.html?v=C63A-3-S401_2018050820180508)):
+Participating independent entities include: ([*UC 63A-3-401(3)*](https://le.utah.gov/xcode/Title63A/Chapter3/63A-3-S401.html?v=C63A-3-S401_2018050820180508))
 
 * Utah Beef Council
 * Utah Dairy Commission
@@ -56,7 +56,7 @@ Participating local entities include:
   + Local building authorities ([*UC 17D-2*](https://le.utah.gov/xcode/Title17D/Chapter2/17D-2.html?v=C17D-2_1800010118000101) governments)
   + Local health authorities ([*UC 26A*](https://le.utah.gov/xcode/Title26A/26A.html?v=C26A_1800010118000101) governments)
 
-Participating local entities do not include ([*UC 63A-3-401(4)(i)*](https://le.utah.gov/xcode/Title63A/Chapter3/63A-3-S401.html?v=C63A-3-S401_2018050820180508)): 
+Participating local entities do not include: ([*UC 63A-3-401(4)(i)*](https://le.utah.gov/xcode/Title63A/Chapter3/63A-3-S401.html?v=C63A-3-S401_2018050820180508)) 
 * Taxed interlocal entities ([*UC 11-13-602*](https://le.utah.gov/xcode/Title11/Chapter13/11-13-S602.html?v=C11-13-S602_2016051020160510) governments)
   + Utah Associated Municipal Power Systems
   + Utah Municipal Power Agency
