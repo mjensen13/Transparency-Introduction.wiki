@@ -42,5 +42,19 @@ Participating local entities include:
 * Counties
 * Municipalities ([*UC 10-1-104(5)*](https://le.utah.gov/xcode/Title10/Chapter1/10-1-S104.html?v=C10-1-S104_2015051220150512) governments)
     + Cities, towns, and metro townships.
-* Local districts ([*UC 17B-1-102*](https://le.utah.gov/xcode/Title17B/Chapter1/17B-1-S102.html?v=C17B-1-S102_2016051020160510) governments)
+* Local districts ([*UC 17B*](https://le.utah.gov/xcode/Title17B/17B.html) governments)
   + Cemetery maintenance districts, drainage districts, fire protection districts, improvement districts, irrigation districts, metropolitan water districts, mosquito abatement districts, public transit districts, service area districts, water conservancy districts, and municipal services districts.
+* Special service districts ([*UC 17D-1*](https://le.utah.gov/xcode/Title17D/Chapter1/17D-1.html?v=C17D-1_1800010118000101) governments)
+* Housing authorities ([*UC 35A-8-4*](https://le.utah.gov/xcode/Title35A/Chapter8/35A-8-P4.html?v=C35A-8-P4_1800010118000101) governments)
+* School districts
+* Charter schools
+* Interlocal entities, joint or cooperative undertakings, or projects, programs, or undertakings entered into by interlocal agreement ([*UC 11-13*](https://le.utah.gov/xcode/Title11/Chapter13/11-13.html) governments)
+* Conservation districts ([*UC 17D-3*](https://le.utah.gov/xcode/Title17D/Chapter3/17D-3.html?v=C17D-3_1800010118000101) governments)
+* Entities that would be considered a component unit of the participating local entities listed above, as determined by the Governmental Accounting Standards Board.
+    + Community reinvestment agencies ([*UC 17C*](https://le.utah.gov/xcode/Title17C/17C.html?v=C17C_2016051020160510) governments)
+    + Local building authorities ([*UC 17D-2*](https://le.utah.gov/xcode/Title17D/Chapter2/17D-2.html?v=C17D-2_1800010118000101) governments)
+    + Local health authorities ([*UC 26A*](https://le.utah.gov/xcode/Title26A/26A.html?v=C26A_1800010118000101) governments)
+
+
+
+([**]() governments)
