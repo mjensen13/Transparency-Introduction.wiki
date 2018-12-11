@@ -1,5 +1,5 @@
 [Home](https://github.com/mjensen13/Transparency-Introduction/wiki)
 
-[Understanding Transparency](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Data)
+[Understanding Transparency](https://github.com/mjensen13/Transparency-Introduction/wiki/Understanding-Transparency)
 
-[The Transparency Data](https://github.com/mjensen13/Transparency-Introduction/wiki/Understanding-Transparency)
+[The Transparency Data](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Data)
