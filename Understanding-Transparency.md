@@ -64,4 +64,15 @@ Participating local entities do not include: ([*UC 63A-3-401(4)(i)*](https://le.
 
 # Reporting Requirements
 
-Participating entities must use the [Transparency File Layout]() when submitting financial information to Transparency
+Participating entities must:
+
+* Use the [Transparency File Layout](https://finance.utah.gov/wp-content/uploads/filelayout.pdf) when submitting financial information to Transparency.
+  + School districts and charter schools must submit data using the Utah State Board of Education's [*Chart of Accounts*](https://www.schools.utah.gov/financialoperations/reporting).
+  + All other participating entities must submit data using the State Auditor's [*Uniform Chart of Accounts*](https://auditor.utah.gov/local-government-2/publications/uniform-chart-of-accounts/).
+* Submit revenue and expense transactions at least quarterly and within one month after the end of the entity's fiscal quarter.
+* Submit year-end transactions (including audit adjustments) no later than six months after the entity's fiscal year end.
+* Submit W-2 employee compensation information at least once per year and within three months after the entity's fiscal year end.
+
+The CFO for each participating entity is requires to make the following certification within 90 calendar days following the end of the entity's fiscal year:
+
+> "To the best of my knowledge and belief the transactions and information uploaded for our entity in the following time periods were complete, accurate, and in compliance with applicable statutes and policies of the Utah Transparency Advisory Board as of the data submitted. The data submitted was unaudited." 
