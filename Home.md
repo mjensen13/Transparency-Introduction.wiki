@@ -1,5 +1,3 @@
-Welcome to the Transparency-Introduction wiki.
-
 Quick Reference List
 
 * [Transparency Website](https://www.utah.gov/transparency/)
