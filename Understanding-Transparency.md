@@ -40,6 +40,7 @@ Participating independent entities do not include:
 Participating local entities include:
 
 * Counties
-* Municipalities (cities, towns, and metro townships) ([*UC 10-1-104(5)*](https://le.utah.gov/xcode/Title10/Chapter1/10-1-S104.html?v=C10-1-S104_2015051220150512) governments)
+* Municipalities ([*UC 10-1-104(5)*](https://le.utah.gov/xcode/Title10/Chapter1/10-1-S104.html?v=C10-1-S104_2015051220150512) governments)
     + Cities, towns, and metro townships.
-* Local districts ([**]() governments)
+* Local districts ([*UC 17B-1-102*](https://le.utah.gov/xcode/Title17B/Chapter1/17B-1-S102.html?v=C17B-1-S102_2016051020160510) governments)
+  + Cemetery maintenance districts, drainage districts, fire protection districts, improvement districts, irrigation districts, metropolitan water districts, mosquito abatement districts, public transit districts, service area districts, water conservancy districts, and municipal services districts.
