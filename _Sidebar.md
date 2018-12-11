@@ -1,7 +1,6 @@
 [Home](https://github.com/mjensen13/Transparency-Introduction/wiki)
 
 [Understanding Transparency](https://github.com/mjensen13/Transparency-Introduction/wiki/Understanding-Transparency)
-
 * Introduction
 * Participating Entities
 * Reporting Requirements
