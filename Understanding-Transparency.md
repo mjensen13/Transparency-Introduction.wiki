@@ -61,3 +61,7 @@ Participating local entities do not include: ([*UC 63A-3-401(4)(i)*](https://le.
   + Utah Associated Municipal Power Systems
   + Utah Municipal Power Agency
   + Intermountain Power Agency
+
+# Reporting Requirements
+
+Participating entities must use the [Transparency File Layout]() when submitting financial information to Transparency
