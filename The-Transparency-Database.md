@@ -53,11 +53,11 @@ Variable Descriptions
 
 # Vendor_Summary Table
 
-Table Comments:
+Table Comments
 
 * Vendor_Summary is updated as frequently as a new batch is processed.
 
-Variable Descriptions:
+Variable Descriptions
 
 * 
 
