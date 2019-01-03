@@ -33,7 +33,7 @@ The most useful tables to use when analyzing the Transparency data are: batch, e
 
 # Transaction Tables
 
-## Variable Descriptions
+Variable Descriptions
 
 * posting_date: The date the financial transaction was posted to the entity's general ledger. 
   + The posting date may be different than the actual transaction date, as some entities (such as small local districts) post information to the general ledger once a month, or sometimes even less frequently.
@@ -57,5 +57,7 @@ Table Comments:
 
 * Vendor_Summary is updated as frequently as a new batch is processed.
 
-## Variable Descriptions
+Variable Descriptions:
+
+* 
 
