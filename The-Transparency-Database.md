@@ -53,3 +53,9 @@ The most useful tables to use when analyzing the Transparency data are: batch, e
 
 # Vendor_Summary Table
 
+Table Comments:
+
+* Vendor_Summary is updated as frequently as a new batch is processed.
+
+## Variable Descriptions
+
