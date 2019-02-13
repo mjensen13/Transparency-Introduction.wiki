@@ -55,6 +55,8 @@ Variable Descriptions:
 
 # Summary Tables
 
+The Summary Tables are not for summarizing information by fiscal year. Rather, these tables are for summarizing the data by organization (org), category (cat), fund, program, and function. The reason the Summary Tables should not be used to get by-year summaries is that each transaction can be assigned multiple classifications (e.g., org1, org2, cat1, cat2, and fund1). In such a situation, the transaction will appear as many times as it has a unique classification, thus inflating the by-year totals for that entity.
+
 # Transaction Tables
 
 Variable Descriptions
