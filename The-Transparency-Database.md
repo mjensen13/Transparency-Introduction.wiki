@@ -25,7 +25,31 @@ The most useful tables to use when analyzing the Transparency data are: batch, e
 
 # Batch Table
 
+The Batch Table contain the files ("batches") entities upload to Transparency.
 
+Variable Descriptions:
+
+* file_record_count:
+* file_total_amount:
+* upload_file:
+* fiscal_period_updated:
+* begin_txn_date:
+* end_txn_date:
+* entity_id:
+* user_record_count:
+* user_total_amount:
+* upload_username:
+* upload_date:
+* processed_date:
+* status: Options include: DELETED, DONTDELETE, INVALID, PROCESSED, PROCESSING, RESUM, and UPLOADED.
+  + DELETED: Batch has been deleted (usually at the entity's request due to errors in the data or the need to replace it with year-end corrected data).
+  + DONTDELETE: Similar to PROCESSED, though DONTDELETE indicates the batch contains multiple years of data, across archived and unarchived years (e.g., part of the batch is processed into the Transaction Table and part is processed into the Transaction_2013 Table).
+  + INVALID: When a user uploads a batch, the user is required to enter the total record count and total amount of the batch. If the user_record_count and user_total_amount fields don't match the file_record_count and file_total_amount fields after the batch has processed, the batch is assigned this status and rejected.
+  + PROCESSED: The batch has been processed successfully.
+  + PROCESSING: The batch is currently being processed.
+  + RESUM: Indicates that an entity's data totals must be recalculated due to a deleted batch. Recalculation happens twice per month (this means that the totals displayed on the website may temporarily not match the totals from the Transaction Tables).
+  + UPLOADED: The batch is waiting to be processed. Batches are usually processed within 24 hours, but a backlog of uploaded batches may delay processing for up to a week or more. 
+* status_message:
 
 # Entity Table
 
