@@ -72,6 +72,7 @@ Variable Descriptions
   + 2: Revenue transaction
   + 3: W-2 employee transaction
   + 7: Balance Sheet transaction (entities are no longer required to upload balance sheets, so this is an infrequently-used and unreliable transaction type to analyze)
+  + Other types are present in the data (e.g., 5 and 6), but these are not valid entries.
 
 # Transaction_Group Table
 
