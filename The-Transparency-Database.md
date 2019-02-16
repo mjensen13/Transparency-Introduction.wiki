@@ -23,9 +23,9 @@ As of July 2018, the Transparency data is stored in an Amazon Aurora MySQL datab
 
 The most useful tables to use when analyzing the Transparency data are: batch, entity, summary tables, transaction tables, transaction_group, vendor, and vendor_summary.
 
-# Batch Table
+# Batch and Batch_Backup Tables
 
-The Batch Table contain the files ("batches") entities upload to Transparency.
+The Batch and Batch_Backup tables contain the files ("batches") entities upload to Transparency. The Batch Table contains the non-archived batches and Batch_Backup contains the archived batches.
 
 Variable Descriptions:
 
@@ -43,7 +43,7 @@ Variable Descriptions:
 * processed_date:
 * status:
   + DELETED: Batch has been deleted (usually at the entity's request due to errors in the data or the need to replace it with year-end corrected data).
-  + DONTDELETE: Similar to PROCESSED, though DONTDELETE indicates the batch contains multiple years of data, across archived and unarchived years (e.g., part of the batch is processed into the Transaction Table and part is processed into the Transaction_2013 Table).
+  + DONTDELETE: Similar to PROCESSED, though DONTDELETE indicates the batch contains multiple years of data, across archived and non-archived years (i.e., part of the batch is in the Batch Table and part is in the Batch_Backup Table).
   + INVALID: When a user uploads a batch, the user is required to enter the total record count and total amount of the batch. If the user_record_count and user_total_amount fields don't match the file_record_count and file_total_amount fields after the batch has processed, the batch is assigned this status and rejected.
   + PROCESSED: The batch has been processed successfully.
   + PROCESSING: The batch is currently being processed.
@@ -78,6 +78,20 @@ Variable Descriptions
 
 # Vendor
 
+Table Comments
+
+* The Vendor Table contains any vendor that has been reported to Transparency, which includes vendors that belong to deleted batches. This means that some of the vendors listed in this table are not tied to any transactions in the Transactions Tables. The Vendor_Summary Table contains the data for vendors that have not been deleted, so use Vendor_Summary to filter the data in Vendor.
+
+Variable Descriptions:
+
+* id: The vendor's Transparency ID.
+* name: The vendor's name.
+* entity_id: The Transparency ID of the entity that reported the vendor.
+* gender: Values are 1 (male), 0 (female), NA.
+* title: Job title of vendor.
+* hourly_rate: 
+* createdDate:
+
 # Vendor_Summary Table
 
 Table Comments
@@ -86,5 +100,11 @@ Table Comments
 
 Variable Descriptions
 
-* 
+* entity_id: The Transparency ID of the entity that reported the vendor.
+* type: The transaction type (1 = expense, 2 = revenue, 3 = W-2 compensation, 7 = balance sheet)
+* fiscal_year:
+* total: Total dollar amount.
+* vendor_id: The vendor's Transparency ID.
+* count: The number of records the entity reported for that vendor ID.
+* id: The vendor summary Transparency ID.
 
