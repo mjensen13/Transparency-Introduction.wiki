@@ -3,8 +3,7 @@
 As of July 2018, the Transparency data is stored in an Amazon Aurora MySQL database, which contains the following tables (note that you may not see all of the tables listed below, as access to certain tables is restricted due to privacy and security concerns):
 
 * admin_email
-* batch
-* batch_backup
+* batch and batch_backup
 * certification
 * cms_content
 * contact
