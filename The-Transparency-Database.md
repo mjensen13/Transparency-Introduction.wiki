@@ -77,9 +77,12 @@ Variable Descriptions
 
 # Vendor
 
+Though the name of this table is "Vendor," it contains the name of anyone who is a payee, customer, or vendor for a transaction. 
+
 Table Comments
 
 * The Vendor Table contains any vendor that has been reported to Transparency, which includes vendors that belong to deleted batches. This means that some of the vendors listed in this table are not tied to any transactions in the Transactions Tables. The Vendor_Summary Table contains the data for vendors that have not been deleted, so use Vendor_Summary to filter the data in Vendor.
+* The name and gender of anyone whose information is private, protected, or controlled are reported as "Not Provided."
 
 Variable Descriptions:
 
@@ -93,7 +96,9 @@ Variable Descriptions:
 
 # Vendor_Summary Table
 
-Table Comments
+Like the Vendor Table, this table contains the names of the payees, customers, and vendors.
+
+Table Comments 
 
 * Vendor_Summary is updated as frequently as a new batch is processed.
 
