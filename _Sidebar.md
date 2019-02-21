@@ -2,7 +2,7 @@
 Quick Reference List
 
 [Understanding Transparency](https://github.com/mjensen13/Transparency-Introduction/wiki/Understanding-Transparency)
-Introduction  
+[Introduction](https://github.com/mjensen13/Transparency-Introduction/wiki/Understanding-Transparency#introduction)  
 [Participating Entities](https://github.com/mjensen13/Transparency-Introduction/wiki/Understanding-Transparency#participating-entities)  
 [Reporting Requirements](https://github.com/mjensen13/Transparency-Introduction/wiki/Understanding-Transparency#reporting-requirements)
 
