@@ -3,7 +3,8 @@
 As of July 2018, the Transparency data is stored in an Amazon Aurora MySQL database, which contains the following tables (note that you may not see all of the tables listed below, as access to certain tables is restricted due to privacy and security concerns):
 
 * admin_email
-* batch and batch_backup
+* batch
+* batch_backup
 * certification
 * cms_content
 * contact
@@ -22,25 +23,69 @@ As of July 2018, the Transparency data is stored in an Amazon Aurora MySQL datab
 
 The most useful tables to use when analyzing the Transparency data are: batch, entity, summary tables, transaction tables, transaction_group, vendor, and vendor_summary.
 
-# Batch and Batch_Backup Tables
+# batch
 
-The Batch and Batch_Backup tables contain the files ("batches") entities upload to Transparency. The Batch Table contains the non-archived batches and Batch_Backup contains the archived batches.
+### Table Notes
 
-Variable Descriptions:
+batch contains meta-data on each non-archived file ("batch") uploaded to Transparency.
+* Uploaded files are processed on weekdays, starting at 5 p.m.
+* Files are usually processed within 24 hours, but may take a week or more when the number or size of files waiting to be processed is large.
 
-* file_record_count:
-* file_total_amount:
-* upload_file:
-* fiscal_period_updated:
-* begin_txn_date:
-* end_txn_date:
-* entity_id:
-* user_record_count:
-* user_total_amount:
-* upload_username:
-* upload_date:
-* processed_date:
-* status:
+### Field Notes:
+
+id: The file ("batch") id.
+* Example Value: 375 (_bigint unsigned_)
+* Notes: Tie to transaction and transaction_* tables.
+
+file_record_count: The number of records in the file ("batch").
+* Example Value: 1000 (_bigint unsigned_)
+* Notes: 
+
+file_total_amount: The total dollar amount of all records in the file ("batch").
+* Example Value: 3.093401e+09 (_decimal_)
+* Notes:
+
+upload_file:
+* Example Value:
+* Notes:
+ 
+fiscal_period_updated:
+* Example Value:
+* Notes:
+
+begin_txn_date:
+* Example Value:
+* Notes:
+
+end_txn_date:
+* Example Value:
+* Notes:
+
+entity_id:
+* Example Value:
+* Notes:
+
+user_record_count:
+* Example Value:
+* Notes:
+
+user_total_amount:
+* Example Value:
+* Notes:
+
+upload_username:
+* Example Value:
+* Notes:
+
+upload_date:
+* Example Value:
+* Notes:
+
+processed_date:
+* Example Value:
+* Notes:
+
+status:
   + DELETED: Batch has been deleted (usually at the entity's request due to errors in the data or the need to replace it with year-end corrected data).
   + DONTDELETE: Similar to PROCESSED, though DONTDELETE indicates the batch contains multiple years of data, across archived and non-archived years (i.e., part of the batch is in the Batch Table and part is in the Batch_Backup Table).
   + INVALID: When a user uploads a batch, the user is required to enter the total record count and total amount of the batch. If the user_record_count and user_total_amount fields don't match the file_record_count and file_total_amount fields after the batch has processed, the batch is assigned this status and rejected.
@@ -48,7 +93,14 @@ Variable Descriptions:
   + PROCESSING: The batch is currently being processed.
   + RESUM: Indicates that an entity's data totals must be recalculated due to a deleted batch. Recalculation happens twice per month (this means that the totals displayed on the website may temporarily not match the totals from the Transaction Tables).
   + UPLOADED: The batch is waiting to be processed. Batches are usually processed within 24 hours, but a backlog of uploaded batches may delay processing for up to a week or more. 
-* status_message:
+
+status_message:
+* Example Value:
+* Notes:
+
+# batch_backup
+
+Contains the same fields as batch, though this table is for archived data.
 
 # Entity Table
 
