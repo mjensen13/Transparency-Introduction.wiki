@@ -39,53 +39,41 @@ batch contains meta-data on each non-archived file ("batch") uploaded to Transpa
 * file_record_count: The number of records in the file.
   * Example Value: 1000
   * Notes: 
-
-file_total_amount: The total dollar amount of all records in the file.
-* Example Value: 3.093401e+09
-* Notes:
-
-upload_file: The name of the uploaded file, as assigned by the person who uploaded it. 
-* Example Value: TRN09001.txt
-* Notes:
- 
-fiscal_period_updated: The fiscal year the file contains records for.
-* Example Value:
-* Notes: Not a useful field, as there are often `NA` values.
-
-begin_txn_date: The earliest posting date of the transactions contained in the file.
-* Example Value: 2009-06-30
-* Notes:
-
-end_txn_date: The most recent posting date of the transactions contained in the file.
-* Example Value: 2010-02-28
-* Notes:
-
-entity_id: The 
-* Example Value:
-* Notes:
-
-user_record_count:
-* Example Value:
-* Notes:
-
-user_total_amount:
-* Example Value:
-* Notes:
-
-upload_username:
-* Example Value:
-* Notes:
-
-upload_date:
-* Example Value:
-* Notes:
-
-processed_date:
-* Example Value:
-* Notes:
-
-status:
-  + DELETED: Batch has been deleted (usually at the entity's request due to errors in the data or the need to replace it with year-end corrected data).
+* file_total_amount: The total dollar amount of all records in the file.
+  * Example Value: 3.093401e+09
+  * Notes:
+* upload_file: The name of the uploaded file, as assigned by the person who uploaded it. 
+  * Example Value: TRN09001.txt
+  * Notes: 
+* fiscal_period_updated: The fiscal year the file contains records for.
+  * Example Value:
+  * Notes: Not a useful field, as there are often `NA` values.
+* begin_txn_date: The earliest posting date of the transactions contained in the file.
+  * Example Value: 2009-06-30
+  * Notes:
+* end_txn_date: The most recent posting date of the transactions contained in the file.
+  * Example Value: 2010-02-28
+  * Notes:
+* entity_id: The 
+  * Example Value:
+  * Notes:
+* user_record_count:
+  * Example Value:
+  * Notes:
+* user_total_amount:
+  * Example Value:
+  * Notes:
+* upload_username:
+  * Example Value:
+  * Notes:
+* upload_date:
+  * Example Value:
+  * Notes:
+* processed_date:
+  * Example Value:
+  * Notes:
+* status:
+  * DELETED: Batch has been deleted (usually at the entity's request due to errors in the data or the need to replace it with year-end corrected data).
   + DONTDELETE: Similar to PROCESSED, though DONTDELETE indicates the batch contains multiple years of data, across archived and non-archived years (i.e., part of the batch is in the Batch Table and part is in the Batch_Backup Table).
   + INVALID: When a user uploads a batch, the user is required to enter the total record count and total amount of the batch. If the user_record_count and user_total_amount fields don't match the file_record_count and file_total_amount fields after the batch has processed, the batch is assigned this status and rejected.
   + PROCESSED: The batch has been processed successfully.
