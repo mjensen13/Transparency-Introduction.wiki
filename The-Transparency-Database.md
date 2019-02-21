@@ -33,13 +33,12 @@ batch contains meta-data on each non-archived file ("batch") uploaded to Transpa
 
 ### Field Notes:
 
-id: The file id.
-* Example Value: 375
-* Notes: Tie to transaction and transaction_* tables.
-
-file_record_count: The number of records in the file.
-* Example Value: 1000
-* Notes: 
+* id: The file id.
+  * Example Value: 375
+  * Notes: Tie to transaction and transaction_* tables.
+* file_record_count: The number of records in the file.
+  * Example Value: 1000
+  * Notes: 
 
 file_total_amount: The total dollar amount of all records in the file.
 * Example Value: 3.093401e+09
