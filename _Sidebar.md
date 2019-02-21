@@ -6,5 +6,5 @@ Introduction
 Participating Entities  
 Reporting Requirements
 
-[The Transparency Database](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database)
+[The Transparency Database](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database)  
 [batch](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#batch)
