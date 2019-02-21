@@ -3,8 +3,8 @@ Quick Reference List
 
 [Understanding Transparency](https://github.com/mjensen13/Transparency-Introduction/wiki/Understanding-Transparency)
 Introduction  
-Participating Entities  
-Reporting Requirements
+[Participating Entities](https://github.com/mjensen13/Transparency-Introduction/wiki/Understanding-Transparency#participating-entities)  
+[Reporting Requirements]
 
 [The Transparency Database](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database)  
 [batch](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#batch)
