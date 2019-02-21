@@ -1,5 +1,5 @@
 [Home](https://github.com/mjensen13/Transparency-Introduction/wiki)  
-- Quick Reference List
+[- Quick Reference List]
 
 [Understanding Transparency](https://github.com/mjensen13/Transparency-Introduction/wiki/Understanding-Transparency)  
 [- Introduction](https://github.com/mjensen13/Transparency-Introduction/wiki/Understanding-Transparency#introduction)  
