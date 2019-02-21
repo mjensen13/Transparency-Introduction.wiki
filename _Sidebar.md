@@ -8,4 +8,4 @@
 
 [The Transparency Database](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database)  
 [- Introduction](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#introduction)  
-[- batch](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#batch)
+[- batch table](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#batch)
