@@ -33,35 +33,35 @@ batch contains meta-data on each non-archived file ("batch") uploaded to Transpa
 
 ### Field Notes:
 
-id: The file ("batch") id.
-* Example Value: 375 (_bigint unsigned_)
+id: The file id.
+* Example Value: 375
 * Notes: Tie to transaction and transaction_* tables.
 
-file_record_count: The number of records in the file ("batch").
-* Example Value: 1000 (_bigint unsigned_)
+file_record_count: The number of records in the file.
+* Example Value: 1000
 * Notes: 
 
-file_total_amount: The total dollar amount of all records in the file ("batch").
-* Example Value: 3.093401e+09 (_decimal_)
+file_total_amount: The total dollar amount of all records in the file.
+* Example Value: 3.093401e+09
 * Notes:
 
-upload_file:
-* Example Value:
+upload_file: The name of the uploaded file, as assigned by the person who uploaded it. 
+* Example Value: TRN09001.txt
 * Notes:
  
-fiscal_period_updated:
+fiscal_period_updated: The fiscal year the file contains records for.
 * Example Value:
+* Notes: Not a useful field, as there are often `NA` values.
+
+begin_txn_date: The earliest posting date of the transactions contained in the file.
+* Example Value: 2009-06-30
 * Notes:
 
-begin_txn_date:
-* Example Value:
+end_txn_date: The most recent posting date of the transactions contained in the file.
+* Example Value: 2010-02-28
 * Notes:
 
-end_txn_date:
-* Example Value:
-* Notes:
-
-entity_id:
+entity_id: The 
 * Example Value:
 * Notes:
 
