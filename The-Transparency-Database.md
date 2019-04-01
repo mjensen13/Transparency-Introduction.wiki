@@ -38,52 +38,47 @@ batch contains meta-data on each non-archived file ("batch") uploaded to Transpa
   * Notes: Tie to transaction and transaction_* tables.
 * file_record_count: The number of records in the file.
   * Example Value: 1000
-  * Notes: 
+  * Notes: The file_record_count value is calculated while the batch is processed. If the file_record_count value does not match the user_record_count value, the batch is rejected and assigned the INVALID batch status.
 * file_total_amount: The total dollar amount of all records in the file.
   * Example Value: 3.093401e+09
-  * Notes:
+  * Notes: The file_total_amount value is calculated while the batch is processed. If the file_total_amount value does not match the user_total_amount value, the batch is rejected and assigned the INVALID batch status.
 * upload_file: The name of the uploaded file, as assigned by the person who uploaded it. 
   * Example Value: TRN09001.txt
-  * Notes: 
+  * Notes: There is no standard for how uploaded files should be named.
 * fiscal_period_updated: The fiscal year the file contains records for.
   * Example Value:
   * Notes: Not a useful field, as there are often `NA` values.
 * begin_txn_date: The earliest posting date of the transactions contained in the file.
   * Example Value: 2009-06-30
-  * Notes:
 * end_txn_date: The most recent posting date of the transactions contained in the file.
   * Example Value: 2010-02-28
+* entity_id: The entity's Transparency ID.
+  * Example Value: 623
+* user_record_count: The total number of records in the batch, as inputted by the person uploading the batch.
+  * Example Value: 1644
+  * Notes: This value is used as a quality check on the data in the batch. If the user_record_count value does not match the file_record_count value, the batch is rejected and assigned the INVALID batch status.
+* user_total_amount: The total amount represented by the transactions in the batch, as inputted by the person uploading the batch.
+  * Example Value: 3057280.6
+  * Notes: This value is used as a quality check on the data in the batch. If the user_total_amount value does not match the file_total_amount value, the batch is rejected and assigned the INVALID batch status.
+* upload_username: The username of the person uploading the batch to Transparency.
+  * Example Value: jeremy3walker
+* upload_date: The date the batch was uploaded to Transparency.
+  * Example Value: 2012-04-13 15:57:01
   * Notes:
-* entity_id: The 
-  * Example Value:
-  * Notes:
-* user_record_count:
-  * Example Value:
-  * Notes:
-* user_total_amount:
-  * Example Value:
-  * Notes:
-* upload_username:
-  * Example Value:
-  * Notes:
-* upload_date:
-  * Example Value:
-  * Notes:
-* processed_date:
-  * Example Value:
-  * Notes:
-* status:
+* processed_date: The date the batch was most-recently processed.
+  * Example Value: 2013-08-26 15:02:28
+  * Notes: A batch may be processed more than once, such as when a local government official requests the batch be deleted. This means that a batch's processed date may not make sense when viewed together with the batch's upload date, as the processed date could be a date several years after the batch was uploaded. 
+* status: The batch's status. Possible status options are:
   * DELETED: Batch has been deleted (usually at the entity's request due to errors in the data or the need to replace it with year-end corrected data).
-  + DONTDELETE: Similar to PROCESSED, though DONTDELETE indicates the batch contains multiple years of data, across archived and non-archived years (i.e., part of the batch is in the Batch Table and part is in the Batch_Backup Table).
+  + DONTDELETE: Similar to PROCESSED, though DONTDELETE indicates the batch contains multiple years of data, across archived and non-archived years (e.g., some data is in transaction_2009 and some is in transaction_2010).
   + INVALID: When a user uploads a batch, the user is required to enter the total record count and total amount of the batch. If the user_record_count and user_total_amount fields don't match the file_record_count and file_total_amount fields after the batch has processed, the batch is assigned this status and rejected.
   + PROCESSED: The batch has been processed successfully.
   + PROCESSING: The batch is currently being processed.
   + RESUM: Indicates that an entity's data totals must be recalculated due to a deleted batch. Recalculation happens twice per month (this means that the totals displayed on the website may temporarily not match the totals from the Transaction Tables).
   + UPLOADED: The batch is waiting to be processed. Batches are usually processed within 24 hours, but a backlog of uploaded batches may delay processing for up to a week or more. 
-
-status_message:
-* Example Value:
-* Notes:
+status_message: An explanation for the assigned batch status.
+* Example Value: Found invalid rows
+* Notes: This field is usually `NA`, but if there is a message it is usually tied to an INVALID batch status.
 
 # Entity Table
 
