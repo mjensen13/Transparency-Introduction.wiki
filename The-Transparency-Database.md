@@ -81,9 +81,63 @@ status_message: An explanation for the assigned batch status.
 
 # Entity Table
 
+### Table Notes
+
+### Field Notes
+
+* 
+  * Example Value: 
+  * Notes: 
+
+* 
+  * Example Value: 
+  * Notes: 
+
+* 
+  * Example Value: 
+  * Notes: 
+
+* 
+  * Example Value: 
+  * Notes: 
+
+* 
+  * Example Value: 
+  * Notes: 
+
+* 
+  * Example Value: 
+  * Notes: 
+
+* 
+  * Example Value: 
+  * Notes: 
+
+* 
+  * Example Value: 
+  * Notes: 
+
+* 
+  * Example Value: 
+  * Notes: 
+
+* 
+  * Example Value: 
+  * Notes: 
+
+* 
+  * Example Value: 
+  * Notes: 
+
 # Summary Tables
 
+### Table Notes
+
 The Summary Tables are not for summarizing information by fiscal year. Rather, these tables are for summarizing the data by organization (org), category (cat), fund, program, and function. The reason the Summary Tables should not be used to get by-year summaries is that each transaction can be assigned multiple classifications (e.g., org1, org2, cat1, cat2, and fund1). In such a situation, the transaction will appear as many times as it has a unique classification, thus inflating the by-year totals for that entity.
+
+### Field Notes
+
+
 
 # Transaction Tables
 
@@ -104,7 +158,15 @@ Variable Descriptions
 
 # Transaction_Group Table
 
+### Table Notes
+
+### Field Notes
+
 # Vendor
+
+### Table Notes
+
+### Field Notes
 
 Though the name of this table is "Vendor," it contains the name of anyone who is a payee, customer, or vendor for a transaction. 
 
@@ -124,6 +186,10 @@ Variable Descriptions:
 * createdDate:
 
 # Vendor_Summary Table
+
+### Table Notes
+
+### Field Notes
 
 Like the Vendor Table, this table contains the names of the payees, customers, and vendors.
 
