@@ -11,12 +11,12 @@ The Utah Public Finance Website, commonly called "Transparency," is authorized b
 
 Governments required to report public financial information to Transparency are called "participating entities" and fit into one of three entity categories: state, independent, and local.
 
-Participating state entities include: ([*UC 63A-3-401(5)*](https://le.utah.gov/xcode/Title63A/Chapter3/63A-3-S401.html?v=C63A-3-S401_2018050820180508))
+Participating state entities include ([*UC 63A-3-401(5)*](https://le.utah.gov/xcode/Title63A/Chapter3/63A-3-S401.html?v=C63A-3-S401_2018050820180508)):
 
 * "The state of Utah, including its executive, legislative, and judicial branches, its departments, divisions, agencies, boards, commissions, councils, committees, and institutions."
 * Entities that would be considered a component unit of the participating state entities listed above, as determined by the Governmental Accounting Standards Board.
 
-Participating independent entities include: ([*UC 63A-3-401(3)*](https://le.utah.gov/xcode/Title63A/Chapter3/63A-3-S401.html?v=C63A-3-S401_2018050820180508))
+Participating independent entities include ([*UC 63A-3-401(3)*](https://le.utah.gov/xcode/Title63A/Chapter3/63A-3-S401.html?v=C63A-3-S401_2018050820180508)):
 
 * Utah Beef Council
 * Utah Dairy Commission
@@ -40,9 +40,9 @@ Participating independent entities do not include:
 Participating local entities include:
 
 * Counties
-* Municipalities ([*UC 10-1-104(5)*](https://le.utah.gov/xcode/Title10/Chapter1/10-1-S104.html?v=C10-1-S104_2015051220150512) governments)
+* Municipalities ([*UC 10-1-104(5)*](https://le.utah.gov/xcode/Title10/Chapter1/10-1-S104.html?v=C10-1-S104_2015051220150512) governments):
   + Cities, towns, and metro townships.
-* Local districts ([*UC 17B*](https://le.utah.gov/xcode/Title17B/17B.html) governments)
+* Local districts ([*UC 17B*](https://le.utah.gov/xcode/Title17B/17B.html) governments):
   + Cemetery maintenance districts, drainage districts, fire protection districts, improvement districts, irrigation districts, metropolitan water districts, mosquito abatement districts, public transit districts, service area districts, water conservancy districts, and municipal services districts.
 * Special service districts ([*UC 17D-1*](https://le.utah.gov/xcode/Title17D/Chapter1/17D-1.html?v=C17D-1_1800010118000101) governments)
 * Housing authorities ([*UC 35A-8-4*](https://le.utah.gov/xcode/Title35A/Chapter8/35A-8-P4.html?v=C35A-8-P4_1800010118000101) governments)
@@ -56,7 +56,7 @@ Participating local entities include:
   + Local building authorities ([*UC 17D-2*](https://le.utah.gov/xcode/Title17D/Chapter2/17D-2.html?v=C17D-2_1800010118000101) governments)
   + Local health authorities ([*UC 26A*](https://le.utah.gov/xcode/Title26A/26A.html?v=C26A_1800010118000101) governments)
 
-Participating local entities do not include: ([*UC 63A-3-401(4)(i)*](https://le.utah.gov/xcode/Title63A/Chapter3/63A-3-S401.html?v=C63A-3-S401_2018050820180508)) 
+Participating local entities do not include ([*UC 63A-3-401(4)(i)*](https://le.utah.gov/xcode/Title63A/Chapter3/63A-3-S401.html?v=C63A-3-S401_2018050820180508)):
 * Taxed interlocal entities ([*UC 11-13-602*](https://le.utah.gov/xcode/Title11/Chapter13/11-13-S602.html?v=C11-13-S602_2016051020160510) governments)
   + Utah Associated Municipal Power Systems
   + Utah Municipal Power Agency
