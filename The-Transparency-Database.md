@@ -130,11 +130,27 @@ The most useful variables from this table are: id, name, govt_lvl, and fiscal_pe
 
 ### Table Notes
 
-The Summary Tables are not for summarizing information by fiscal year. Rather, these tables are for summarizing the data by organization (org), category (cat), fund, program, and function. The reason the Summary Tables should not be used to get by-year summaries is that each transaction can be assigned multiple classifications (e.g., org1, org2, cat1, cat2, and fund1). In such a situation, the transaction will appear as many times as it has a unique classification, thus inflating the by-year totals for that entity.
+The Summary Tables are not for summarizing entity information by fiscal year. Rather, these tables are for summarizing the data by fiscal year AND by organization (org), category (cat), fund, program, and function. The reason the Summary Tables should not be used to get by-year summaries is that each transaction can be assigned multiple classifications (e.g., org1, org2, cat1, cat2, and fund1). In such a situation, the transaction will appear as many times as it has a unique classification, thus inflating the by-year totals for that entity.
 
 ### Field Notes
 
-
+* id: The summary record's Transparency ID.
+  * Example Value: 20504096
+* entity_id: 623
+  * Example Value: West Bountiful
+* trx_type: The transaction type.
+  * Example Value: 2
+  * Notes: Valid transaction types are: 1 (expense), 2 (revenue), 3 (employee compensation), 7 (balance sheet).
+* fiscal_year: The fiscal year of the summary record.
+  * Example Value: 2014
+* total: The total amount of the summary record.
+  * Example Value: 5533400.14
+* count: The number of records summarized into the summary record.
+  * Example Value: 77
+  * Notes: 
+* trx_group_id: The transaction group Transparency ID.
+  * Example Value: 1460021
+  * Notes: Ties to the transaction_group table.
 
 # Transaction Tables
 
