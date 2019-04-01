@@ -48,7 +48,7 @@ Participating local entities include:
 * Housing authorities ([*UC 35A-8-4*](https://le.utah.gov/xcode/Title35A/Chapter8/35A-8-P4.html?v=C35A-8-P4_1800010118000101) governments)
 * School districts
 * Charter schools
-* Interlocal entities, joint or cooperative undertakings, or projects, programs, or undertakings entered into by interlocal agreement ([*UC 11-13*](https://le.utah.gov/xcode/Title11/Chapter13/11-13.html) governments)
+* Interlocal entities, joint or cooperative undertakings, or projects, programs, or undertakings entered into by interlocal agreement ([*UC 11-13*](https://le.utah.gov/xcode/Title11/Chapter13/11-13.html) governments), which include:
   + Associations of governments
 * Conservation districts ([*UC 17D-3*](https://le.utah.gov/xcode/Title17D/Chapter3/17D-3.html?v=C17D-3_1800010118000101) governments)
 * Entities that would be considered a component unit of the participating local entities listed above, as determined by the Governmental Accounting Standards Board, which include:
@@ -57,7 +57,7 @@ Participating local entities include:
   + Local health authorities ([*UC 26A*](https://le.utah.gov/xcode/Title26A/26A.html?v=C26A_1800010118000101) governments)
 
 Participating local entities do not include ([*UC 63A-3-401(4)(i)*](https://le.utah.gov/xcode/Title63A/Chapter3/63A-3-S401.html?v=C63A-3-S401_2018050820180508)):
-* Taxed interlocal entities ([*UC 11-13-602*](https://le.utah.gov/xcode/Title11/Chapter13/11-13-S602.html?v=C11-13-S602_2016051020160510) governments)
+* Taxed interlocal entities ([*UC 11-13-602*](https://le.utah.gov/xcode/Title11/Chapter13/11-13-S602.html?v=C11-13-S602_2016051020160510) governments), which include:
   + Utah Associated Municipal Power Systems
   + Utah Municipal Power Agency
   + Intermountain Power Agency
