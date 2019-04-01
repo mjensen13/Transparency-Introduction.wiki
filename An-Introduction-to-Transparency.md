@@ -1,3 +1,7 @@
+# Transparency
+
+Transparency, formally known as the Utah Public Finance Website, was created to increase the transparency and accountability in Utah government finance. Utah code requires Utah state and local governments to post expense, revenue, and employee compensation data to the Transparency website, for public consumption. This wiki contains a brief introduction to the Transparency data, including a data dictionary explaining the tables and variables in the Transparency database.
+
 # Quick Reference List
 
 * [Transparency Website](https://www.utah.gov/transparency/)
