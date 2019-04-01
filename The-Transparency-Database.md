@@ -64,7 +64,6 @@ batch contains meta-data on each non-archived file ("batch") uploaded to Transpa
   * Example Value: jeremy3walker
 * upload_date: The date the batch was uploaded to Transparency.
   * Example Value: 2012-04-13 15:57:01
-  * Notes:
 * processed_date: The date the batch was most-recently processed.
   * Example Value: 2013-08-26 15:02:28
   * Notes: A batch may be processed more than once, such as when a local government official requests the batch be deleted. This means that a batch's processed date may not make sense when viewed together with the batch's upload date, as the processed date could be a date several years after the batch was uploaded. 
