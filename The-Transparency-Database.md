@@ -85,10 +85,6 @@ status_message:
 * Example Value:
 * Notes:
 
-# batch_backup
-
-Contains the same fields as batch, though this table is for archived data.
-
 # Entity Table
 
 # Summary Tables
