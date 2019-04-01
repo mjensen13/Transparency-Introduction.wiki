@@ -33,7 +33,7 @@ batch contains meta-data on each non-archived file ("batch") uploaded to Transpa
 
 ### Field Notes:
 
-* id: The file id.
+* id: The batch's Transparency id.
   * Example Value: 375
   * Notes: Tie to transaction and transaction_* tables.
 * file_record_count: The number of records in the file.
@@ -83,51 +83,48 @@ status_message: An explanation for the assigned batch status.
 
 ### Table Notes
 
+The most useful variables from this table are: id, name, govt_lvl, and fiscal_period.
+
 ### Field Notes
 
-* 
+* id: The entity's Transparency ID.
+  * Example Value: 623
+* name: The entity's name.
+  * Example Value: West Bountiful
+* govt_lvl: The entity government type. Possible types are:
+  + CITY: Cities and towns
+  + COUNTY
+  + HIGHER EDUCATION
+  + INTERLOCAL
+  + K12 EDUCATION
+  + LOCAL DISTRICTS
+  + SERVICE DISTRICTS
+  + STATE
+  + INDEPENDENT
+  + HOUSING AUTHORITIES
+* fiscal_period: The month the entity's fiscal year begins.
+  * Example Value: 07
+  * Notes: Most governments start their fiscal year on January 1 or July 1.
+* payroll_period: The month the entity's payroll fiscal year begins.
+  * Example Value: 09
+  * Notes: Most governments have the same fiscal year and payroll fiscal year.
+* primary_website: The entity's primary website.
+  * Example Value: http://www.cachecounty.org
+* purchasing_website: The entity's purchasing website.
+  * Example Value: https://provo.edu/business-and-finance/
+  * Notes: This field is usually not populated.
+* primary_contact_id:
   * Example Value: 
   * Notes: 
-
-* 
+* technical_contact_id:
   * Example Value: 
   * Notes: 
-
-* 
+* functional_contact_id:
   * Example Value: 
   * Notes: 
-
-* 
-  * Example Value: 
-  * Notes: 
-
-* 
-  * Example Value: 
-  * Notes: 
-
-* 
-  * Example Value: 
-  * Notes: 
-
-* 
-  * Example Value: 
-  * Notes: 
-
-* 
-  * Example Value: 
-  * Notes: 
-
-* 
-  * Example Value: 
-  * Notes: 
-
-* 
-  * Example Value: 
-  * Notes: 
-
-* 
-  * Example Value: 
-  * Notes: 
+* content: A description of the entity's purpose.
+  * Example Value: Daggett School District creates a learning environment where every student masters the skills and knowledge necessary for meaningful participation in the changing world.
+  * Notes: Generally, this field is not populated with meaningful information.
 
 # Summary Tables
 
@@ -207,3 +204,7 @@ Variable Descriptions
 * count: The number of records the entity reported for that vendor ID.
 * id: The vendor summary Transparency ID.
 
+
+* 
+  * Example Value: 
+  * Notes: 
