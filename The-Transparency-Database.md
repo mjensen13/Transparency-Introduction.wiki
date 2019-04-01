@@ -77,8 +77,8 @@ batch contains meta-data on each non-archived file ("batch") uploaded to Transpa
   + RESUM: Indicates that an entity's data totals must be recalculated due to a deleted batch. Recalculation happens twice per month (this means that the totals displayed on the website may temporarily not match the totals from the Transaction Tables).
   + UPLOADED: The batch is waiting to be processed. Batches are usually processed within 24 hours, but a backlog of uploaded batches may delay processing for up to a week or more. 
 status_message: An explanation for the assigned batch status.
-* Example Value: Found invalid rows
-* Notes: This field is usually `NA`, but if there is a message it is usually tied to an INVALID batch status.
+  + Example Value: Found invalid rows
+  + Notes: This field is usually `NA`, but if there is a message it is usually tied to an INVALID batch status.
 
 # Entity Table
 
