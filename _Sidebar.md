@@ -8,5 +8,10 @@
 
 [The Transparency Database](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database)  
 [- Introduction](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#introduction)  
-[- batch Table](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#batch)  
-[- entity Table](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#entity-table)
+[- Batch Table](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#batch)  
+[- Entity Table](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#entity-table)  
+[- Summary Tables](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#summary-tables)  
+[- Transaction Tables](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#transaction-tables)  
+[- Transaction_Group Table](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#transaction_group-table)  
+[- Vendor Table](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#vendor)  
+[- Vendor_Summary Table](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#vendor_summary-table)
