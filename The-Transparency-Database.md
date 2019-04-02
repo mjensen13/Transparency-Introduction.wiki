@@ -23,7 +23,7 @@ As of July 2018, the Transparency data is stored in an Amazon Aurora MySQL datab
 
 The most useful tables to use when analyzing the Transparency data are: batch, entity, summary tables, transaction tables, transaction_group, vendor, and vendor_summary.
 
-# batch
+# Batch Table
 
 ### Table Notes
 
@@ -153,6 +153,72 @@ The Summary Tables are not for summarizing entity information by fiscal year. Ra
   * Notes: Ties to the transaction_group table.
 
 # Transaction Tables
+
+### Table Notes
+
+
+### Field Notes
+
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
+* 
+  * Example Value: 
+  * Notes: 
 
 Variable Descriptions
 
