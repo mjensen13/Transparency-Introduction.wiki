@@ -159,134 +159,134 @@ The Summary Tables are not for summarizing entity information by fiscal year. Ra
 
 ### Field Notes
 
-* 
+* id: The transaction's Transparency ID.
+  * Example Value: 292646217
+* vendor_code: The vendor ID, as supplied by the entity submitting the data.
+  * Example Value: NA
+  * Notes: This field is displayed as NA, as it is a value used internally to summarize data.
+* posting_date: The date the transaction was posted to the entity's general ledger.
+  * Example Value: 2014-06-30
+  * Notes: The posting date of a transaction may differ from the actual transaction date (especially for entities with small revenues and expenditures).
+* gender: The gender of the employee.
+  * Example Value: M
+  * Notes: This field is only populated for employee compensation (transaction type = 3) data, and is not required if the employee's information is permanently protected. Regardless of whether the employee's information is protected, however, entities tend to not report the gender of the employee.
+* amount: The dollar amount of the transaction.
+  * Example Value: 3734.40
+  * Notes: Revenues and expenditures are represented as positive numbers, excepting instances where the transaction is a correction, reversal, refund, or reduction.
+* batch_id: The Transparency ID for the batch the transaction belongs to.
+  * Example Value: 20793
+* last_mod_date: The date the transaction was most recently modified.
+  * Notes: This field is not used, and has not been used for several years—consider it meaningless.
+* last_mod_user: The user who most recently modified the transaction.
+  * Notes: This field is not used, and has not been used for several years—consider it meaningless.
+* fiscal_year: The fiscal year the transaction belongs to.
+  * Example Value: 2014
+  * Notes: The fiscal_year value does not always match the fiscal year of the posting_date value. This is usually the result of a local government official copying data from a previous batch and failing to update the fiscal_year value.
+* entity_trans_id: The transaction ID, as populated from the entity's general ledger system. 
+  * Example Value: 3621
+* description: The transaction description, as provided by the entity.
+  * Example Value: INTEREST ON LONG-TERM DEBT
+* ref_id: An ID supplied by the entity, indicating transactions that are related to each other (e.g., reversals or corrections).
+  * Example Value: NA
+  * Notes: This field is optional, and therefore usually not populated.
+* type: The transaction type (1 = expense, 2 = revenue, 3 = employee compensation, 7 = balance sheet)
+  * Example Value: 1
+  * Notes: The most useful transaction types are 1, 2, and 3 (few entities have type 7 transactions). Other transaction types exist (e.g., 5 and 6), but they are erroneous values.
+* contract_name: The contract name (required if the transaction is for payment on a contract).
+  * Example Value: NA
+  * Notes: This field is usually NA.
+* contract_number: The contract number (required if the transaction is for payment on a contract).
   * Example Value: 
+  * Notes: This field is usually NA.
+* org1 - org10: The organization level.
+  * Example Value: 1456541
   * Notes: 
-* 
-  * Example Value: 
+    + This field ties to the id column in the Transaction_Group Table, where you will find the name associated with the ID. org1 should be the next level down from the entity, though that is not always how entities report information (e.g., if Beaver County submitted the data, then org1 should be Animal Control. There is a tendency, however, for entities to submit the entity name as org1 and then the next level in the organization hierarchy as org2).
+    + org1 and org2 are usually populated; org3 and org4 rarely; org5-org10 are not used.
+* cat1-cat7: The category of the transaction, which further defines the transaction type.
+  * Example Value: 1172541
   * Notes: 
-* 
-  * Example Value: 
+    + Similar to org1-org10, this field ties to the id column in the Transaction_Group Table.
+    + cat1 is often the same information provided by org1 or org2. cat2 contains information that puts the transaction in a category like "Uniforms" or "Equipment - Supplies & Maintenance."
+    + cat1 and cat2 are the most useful fields.
+* fund1 - fund4: The fund the transaction belongs to.
+  * Example Value: 1002551
   * Notes: 
-* 
-  * Example Value: 
+    + Similar to org1-org10, this field ties to the id column in the Transaction_Group Table. The names of the funds generally match the funds shown in the entity's financial statements (e.g., Water Fund).
+    + fund1 and fund2 are the only fields used.
+* vendor_id: The payee, customer, or vendor's Transparency ID.
+  * Example Value: 5762132
   * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-* 
-  * Example Value: 
-  * Notes: 
-
-Variable Descriptions
-
-* posting_date: The date the financial transaction was posted to the entity's general ledger. 
-  + The posting date may be different than the actual transaction date, as some entities (such as small local districts) post information to the general ledger once a month, or sometimes even less frequently.
-* last_mod_date: An archived variable that is no longer used.
-* last_mod_user: An archived variable that is no longer used.
-* fiscal_year: The entity's fiscal year (which may be different than the calendar year).
-  + Most entities have a fiscal year that begins on January 1 or July 1.
-* type: 
-  + 1: Expense transaction
-  + 2: Revenue transaction
-  + 3: W-2 employee transaction
-  + 7: Balance Sheet transaction (entities are no longer required to upload balance sheets, so this is an infrequently-used and unreliable transaction type to analyze)
-  + Other types are present in the data (e.g., 5 and 6), but these are not valid entries.
+    + This field ties to the id column in the vendor table.
+* hourly_rate: For employee compensation transactions, the employee's hourly rate.
+  * Example Value: NA
+  * Notes: Usually not provided.
+* program1 - program7: For K-12 entities, the Utah State Board of Education program code.
+  * Example Value:
+  * Notes:
+* function1 - function7: For K-12 entities, the Utah State Board of Education function code.
+  * Example Value:
+  * Notes:
+* account_number: For local governments, the Uniform Chart of Account code for the transaction; for school districts and charter schools, the Utah State Board of Education Chart of Accounts code.
+  * Example Value: 500-300901-40010101
+  * Notes: This account code, when populated correctly and consistently by Utah governments, makes analyzing data across entities easier than it would be otherwise. As of April 2019, however, the account_number value does not have a quality review process that ensures the field is useful.
 
 # Transaction_Group Table
 
 ### Table Notes
 
+This table contains the IDs and associated names for the org, cat, fund, program, and function codes provided in the Transaction Tables.
+
+Each unique record gets an ID, including when an entity changes the name of the org, cat, fund, program, or function even slightly (i.e., adding an extra space).
+
 ### Field Notes
+
+* id: The org, cat, fund, program, or function Transparency ID.
+  * Example Value: 1494413
+* name: The name of the org, cat, fund, program, or function.
+  * Example Value: Community Education
+  * Notes: 
+* parent_id: For org2 and lower, cat2 and lower, fund 2, program 2 and lower, and function2 and lower, the id of the classification one level above (e.g., an entity's org2's parent ID would be the ID of org1).
+  * Example Value: 1111447
+* type: The name of the classification.
+  * Example Value: category.
 
 # Vendor
 
 ### Table Notes
 
+Though the name of this table is "Vendor," it contains the name of anyone who is a payee, customer, or vendor for a transaction. This table contains all vendors, payees, and customers reported to Transparency, including those that belong to batches that have been deleted. This means that some of the vendors listed in this table are not tied to any transactions in the Transactions Tables. The Vendor_Summary Table contains the data for vendors that have not been deleted, so use Vendor_Summary to filter the data in Vendor.
+
+The name and gender of anyone whose information is private, protected, or controlled are reported as "Not Provided."
+
 ### Field Notes
 
-Though the name of this table is "Vendor," it contains the name of anyone who is a payee, customer, or vendor for a transaction. 
-
-Table Comments
-
-* The Vendor Table contains any vendor that has been reported to Transparency, which includes vendors that belong to deleted batches. This means that some of the vendors listed in this table are not tied to any transactions in the Transactions Tables. The Vendor_Summary Table contains the data for vendors that have not been deleted, so use Vendor_Summary to filter the data in Vendor.
-* The name and gender of anyone whose information is private, protected, or controlled are reported as "Not Provided."
-
-Variable Descriptions:
-
-* id: The vendor's Transparency ID.
-* name: The vendor's name.
-* entity_id: The Transparency ID of the entity that reported the vendor.
-* gender: Values are 1 (male), 0 (female), NA.
-* title: Job title of vendor.
-* hourly_rate: 
-* createdDate:
+* id: The vendor, payee, or customer's Transparency ID.
+  * Example Value: 1136592
+* name: The name of the vendor, payee, or customer.
+  * Example Value: Centracom Interactive
+* entity_id: The entity's Transparency ID.
+  * Example Value: 427
 
 # Vendor_Summary Table
 
 ### Table Notes
 
+This table is updated as frequently as a new batch is processed.
+
 ### Field Notes
 
-Like the Vendor Table, this table contains the names of the payees, customers, and vendors.
-
-Table Comments 
-
-* Vendor_Summary is updated as frequently as a new batch is processed.
-
-Variable Descriptions
-
-* entity_id: The Transparency ID of the entity that reported the vendor.
-* type: The transaction type (1 = expense, 2 = revenue, 3 = W-2 compensation, 7 = balance sheet)
-* fiscal_year:
-* total: Total dollar amount.
+* entity_id: The entity's Transparency ID.
+  * Example Value: 427
+* type: The transaction type.
+  * Example Value: 2
+* fiscal_year: The fiscal year the data is summarized for.
+  * Example Value: 2018
+* total: The total dollar amount paid to or received from the vendor, payee, or customer.
+  * Example Value: 50942.12
 * vendor_id: The vendor's Transparency ID.
-* count: The number of records the entity reported for that vendor ID.
-* id: The vendor summary Transparency ID.
-
-
-* 
-  * Example Value: 
-  * Notes: 
+  * Example Value: 1920903
+* count: The number of records that make up the summary record.
+  * Example Value: 8
+* id: The vendor_summary record's Transparency ID.
+  * Example Value: 92352122
