@@ -12,6 +12,7 @@
 [- Entity Table](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#entity-table)  
 [- Summary Tables](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#summary-tables)  
 [- Transaction Tables](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#transaction-tables)  
+[-- Understanding posting_date](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#understanding-posting_date)  
 [- Transaction_Group Table](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#transaction_group-table)  
 [- Vendor Table](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#vendor)  
 [- Vendor_Summary Table](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#vendor_summary-table)
