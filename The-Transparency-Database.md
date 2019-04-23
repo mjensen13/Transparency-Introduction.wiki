@@ -164,7 +164,7 @@ The Summary Tables are not for summarizing entity information by fiscal year. Ra
 * vendor_code: The vendor ID, as supplied by the entity submitting the data.
   * Example Value: NA
   * Notes: This field is displayed as NA, as it is a value used internally to summarize data.
-* posting_date: Per the **State of Utah Transparency File Layout**, the date the transaction was posted to the entity's general ledger (this variable can be tricky to understand, so read the notes below).
+* posting_date: Per the *State of Utah Transparency File Layout*, the date the transaction was posted to the entity's general ledger (this variable can be tricky to understand, so read the notes below).
   * Example Value: 2014-06-30
   * Notes: 
     * Local government officials have interpreted the definition of posting_date to mean at least two (and perhaps three) different things. See the section below titled "Understanding posting_date."
@@ -256,9 +256,9 @@ Groceries          $200      June 29, 2018       July 1, 2018    June 30, 2018
 
 Looking back at that budget entry, I know that I spent $200 on groceries on June 29, 2018 and that I paid for those groceries using money from my June budget, though I didn't enter the transaction in my budget until July 1, 2018.
 
-*The problem with the Transparency posting_date field is that the value may be the any of transaction date, posting date, or general ledger date. For this reason, you should consider the granularity of the Transparency data to be annual unless you have specific information from the entity that lets you know otherwise, for the specific fiscal year you are analyzing.*
+**The problem with the Transparency posting_date field is that the value may be the any of transaction date, posting date, or general ledger date. For this reason, you should consider the granularity of the Transparency data to be annual unless you have specific information from the entity that lets you know otherwise, for the specific fiscal year you are analyzing.**
 
-*Therefore, we consider a posting_date that is one month prior to the start of the entity's fiscal year through six month's following the end of the entity's fiscal year to be a valid posting_date.*
+**Therefore, we consider a posting_date that is one month prior to the start of the entity's fiscal year through six month's following the end of the entity's fiscal year to be a valid posting_date.**
 
 # Transaction_Group Table
 
