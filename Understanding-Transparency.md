@@ -1,4 +1,4 @@
-# Introduction
+# Purpose of Transparency
 
 The Utah Public Finance Website, commonly called "Transparency," is authorized by [*Utah Code (UC) 63A-3-4*](https://le.utah.gov/xcode/Title63A/Chapter3/63A-3-P4.html?v=C63A-3-P4_2014040320140513). As outlined in [*UC 63A-3-402*](https://le.utah.gov/xcode/Title63A/Chapter3/63A-3-S402.html?v=C63A-3-S402_2018032220180322), Transparency is meant to:
 
