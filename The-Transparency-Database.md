@@ -164,9 +164,10 @@ The Summary Tables are not for summarizing entity information by fiscal year. Ra
 * vendor_code: The vendor ID, as supplied by the entity submitting the data.
   * Example Value: NA
   * Notes: This field is displayed as NA, as it is a value used internally to summarize data.
-* posting_date: The date the transaction was posted to the entity's general ledger.
+* posting_date: Per the **State of Utah Transparency File Layout**, the date the transaction was posted to the entity's general ledger (this variable can be tricky to understand, so read the notes below).
   * Example Value: 2014-06-30
-  * Notes: The posting date of a transaction may differ from the actual transaction date (especially for entities with small revenues and expenditures).
+  * Notes: 
+    * Local government officials have interpreted the definition of posting_date to mean at least two (and perhaps three) different things. See the section below titled "Understanding posting_date."
 * gender: The gender of the employee.
   * Example Value: M
   * Notes: This field is only populated for employee compensation (transaction type = 3) data, and is not required if the employee's information is permanently protected. Regardless of whether the employee's information is protected, however, entities tend to not report the gender of the employee.
@@ -191,7 +192,7 @@ The Summary Tables are not for summarizing entity information by fiscal year. Ra
   * Notes: This field is optional, and therefore usually not populated.
 * type: The transaction type (1 = expense, 2 = revenue, 3 = employee compensation, 7 = balance sheet)
   * Example Value: 1
-  * Notes: The most useful transaction types are 1, 2, and 3 (few entities have type 7 transactions). Other transaction types exist (e.g., 5 and 6), but they are erroneous values.
+  * Notes: The most useful transaction types are 1, 2, and 3 (few entities have type 7 transactions). The State of Utah reports type 5 and 6 transactions, but I do not know what they mean.
 * contract_name: The contract name (required if the transaction is for payment on a contract).
   * Example Value: NA
   * Notes: This field is usually NA.
@@ -230,6 +231,34 @@ The Summary Tables are not for summarizing entity information by fiscal year. Ra
 * account_number: For local governments, the Uniform Chart of Account code for the transaction; for school districts and charter schools, the Utah State Board of Education Chart of Accounts code.
   * Example Value: 500-300901-40010101
   * Notes: This account code, when populated correctly and consistently by Utah governments, makes analyzing data across entities easier than it would be otherwise. As of April 2019, however, the account_number value does not have a quality review process that ensures the field is useful.
+
+### Understanding posting_date
+
+As defined in the State of Utah Transparency File Layout (2013-08-28 revision), Posting Date is "the date the financial transaction was posted to the entity's general ledger."
+
+Given differences in accounting systems and how people have interpreted the definition of posting_date, however, the values in the posting_date field are not consistent. What the entity uploads as the posting_date value may actually be the transaction date, the posting date, or the General Ledger Date.
+
+As an example, and from the perspective of someone who is not an accountant, I make sense of this situation in the following way:
+
+Say I get my paycheck on the first day of each month, and so I decide to budget my finances on a month-to-month basis. For the month of June 2018, then, my budget period would be June 1, 2018 to June 30, 2018.
+
+Let's say that I went grocery shopping on June 29, but because I was lazy I didn't enter the receipt into my budget until July 1. So, the entry I made in my budget was:
+
+Budget Category    Amount    Transaction Date    Posting Date
+Groceries          $200      June 29, 2018       July 1, 2018
+
+After entering that information, however, I realized that July 1 is the beginning of a new budget period. I needed to decide, then, whether to use June or July's budget to pay for the groceries. I decided to use June's budget, and therefore needed a way to remind my future self of the decision I made. Because the purpose of this information is to only remind me which budget period I decided to use to pay for groceries, I decided to use the last day of the budget period. Thus, seeing a date of June 30, 2018 would remind me that I paid for those groceries with June's budget. I decided to call this date the General Ledger Date.
+
+So, the completed entry I made in my budget was:
+
+Budget Category    Amount    Transaction Date    Posting Date    General Ledger Date
+Groceries          $200      June 29, 2018       July 1, 2018    June 30, 2018
+
+Looking back at that budget entry, I know that I spent $200 on groceries on June 29, 2018 and that I paid for those groceries using money from my June budget, though I didn't enter the transaction in my budget until July 1, 2018.
+
+*The problem with the Transparency posting_date field is that the value may be the any of transaction date, posting date, or general ledger date. For this reason, you should consider the granularity of the Transparency data to be annual unless you have specific information from the entity that lets you know otherwise, for the specific fiscal year you are analyzing.*
+
+*Therefore, we consider a posting_date that is one month prior to the start of the entity's fiscal year through six month's following the end of the entity's fiscal year to be a valid posting_date.*
 
 # Transaction_Group Table
 
