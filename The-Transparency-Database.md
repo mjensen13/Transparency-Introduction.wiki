@@ -190,9 +190,16 @@ The Summary Tables are not for summarizing entity information by fiscal year. Ra
 * ref_id: An ID supplied by the entity, indicating transactions that are related to each other (e.g., reversals or corrections).
   * Example Value: NA
   * Notes: This field is optional, and therefore usually not populated.
-* type: The transaction type (1 = expense, 2 = revenue, 3 = employee compensation, 7 = balance sheet)
+* type: The transaction type.
   * Example Value: 1
-  * Notes: The most useful transaction types are 1, 2, and 3 (few entities have type 7 transactions). The State of Utah reports type 5 and 6 transactions, but I do not know what they mean.
+  * Notes: 
+    + 1 = expenses
+    + 2 = revenue
+    + 3 = employee compensation
+    + 4 = stimulus expense
+    + 5 = stimulus revenue 
+    + 6 = budget 
+    + 7 = balance sheet
 * contract_name: The contract name (required if the transaction is for payment on a contract).
   * Example Value: NA
   * Notes: This field is usually NA.
