@@ -251,15 +251,17 @@ Say I get my paycheck on the first day of each month, and so I decide to budget 
 
 Let's say that I went grocery shopping on June 29, but because I was lazy I didn't enter the receipt into my budget until July 1. So, the entry I made in my budget was:
 
-Budget Category    Amount    Transaction Date    Posting Date
-Groceries          $200      June 29, 2018       July 1, 2018
+| Budget Category | Amount | Transaction Date | Posting Date |
+| --------------- | ------ | ---------------- | ------------ |
+| Groceries       | $200   | June 29, 2018    | July 1, 2018 |
 
 After entering that information, however, I realized that July 1 is the beginning of a new budget period. I needed to decide, then, whether to use June or July's budget to pay for the groceries. I decided to use June's budget, and therefore needed a way to remind my future self of the decision I made. Because the purpose of this information is to only remind me which budget period I decided to use to pay for groceries, I decided to use the last day of the budget period. Thus, seeing a date of June 30, 2018 would remind me that I paid for those groceries with June's budget. I decided to call this date the General Ledger Date.
 
 So, the completed entry I made in my budget was:
 
-Budget Category    Amount    Transaction Date    Posting Date    General Ledger Date
-Groceries          $200      June 29, 2018       July 1, 2018    June 30, 2018
+| Budget Category | Amount | Transaction Date | Posting Date | General Ledger Date |
+| --------------- | ------ | ---------------- | ------------ | ------------------- |
+| Groceries       | $200   | June 29, 2018    | July 1, 2018 | June 30, 2018       |
 
 Looking back at that budget entry, I know that I spent $200 on groceries on June 29, 2018 and that I paid for those groceries using money from my June budget, though I didn't enter the transaction in my budget until July 1, 2018.
 
