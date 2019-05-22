@@ -3,22 +3,22 @@
 As of July 2018, the Transparency data is stored in an Amazon Aurora MySQL database, which contains the following tables (note that you may not see all of the tables listed below, as access to certain tables is restricted due to privacy and security concerns):
 
 * admin_email
-* batch
+* batch (available to all power users)
 * batch_backup
 * certification
 * cms_content
 * contact
-* entity
+* entity (available to all power users)
 * entity_admin
 * export_request
 * government_level
 * invalid_uploaded_rows
-* summary
-* a summary table for each archived year of data (as of December 2018, years 2009-2013)
-* transaction
-* a transaction table for each archived year of data (as of December 2018, years 2009-2013)
-* transaction_group
-* vendor
+* summary (available to all power users)
+* a summary table for each archived year of data (as of December 2018, years 2009-2013) (available to all power users)
+* transaction (available to all power users)
+* a transaction table for each archived year of data (as of December 2018, years 2009-2013) (available to all power users)
+* transaction_group (available to all power users)
+* vendor (available to all power users)
 * vendor_summary
 
 The most useful tables to use when analyzing the Transparency data are: batch, entity, summary tables, transaction tables, transaction_group, vendor, and vendor_summary.
