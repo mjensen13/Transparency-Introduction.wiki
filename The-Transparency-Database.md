@@ -265,7 +265,7 @@ So, the completed entry I made in my budget was:
 
 Looking back at that budget entry, I know that I spent $200 on groceries on June 29, 2018 and that I paid for those groceries using money from my June budget, though I didn't enter the transaction in my budget until July 1, 2018.
 
-**The problem with the Transparency posting_date field is that the value may be the any of transaction date, posting date, or general ledger date. For this reason, you should consider the granularity of the Transparency data to be annual unless you have specific information from the entity that lets you know otherwise, for the specific fiscal year you are analyzing.**
+**The problem with the Transparency posting_date field is that the value may be the any of transaction date, posting date, or general ledger date. When analyzing the data using posting_date, therefore, you must consider the granularity of the data to be at the level of the entity's fiscal year. That is, unless you have information about the posting_date field from a specific entity that you are analyzing, you should assume that the conclusions you can come to about the data become increasingly less certain as you descend from the fiscal year to the posting_date value. For this reason, you should consider the granularity of the Transparency data to be annual unless you have specific information from the entity that lets you know otherwise, for the specific fiscal year you are analyzing.**
 
 **Therefore, we consider a posting_date that is one month prior to the start of the entity's fiscal year through six month's following the end of the entity's fiscal year to be a valid posting_date.**
 
