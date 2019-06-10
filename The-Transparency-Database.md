@@ -241,21 +241,21 @@ The Summary Tables are not for summarizing entity information by fiscal year. Ra
 
 ### Understanding posting_date
 
-As defined in the State of Utah Transparency File Layout (2013-08-28 revision), Posting Date is "the date the financial transaction was posted to the entity's general ledger."
+As defined in the State of Utah Transparency File Layout (2013-08-28 revision), posting_date is "the date the financial transaction was posted to the entity's general ledger."
 
-Given differences in accounting systems and how people have interpreted the definition of posting_date, however, the values in the posting_date field are not consistent. What the entity uploads as the posting_date value may actually be the transaction date, the posting date, or the General Ledger Date.
+Given differences in accounting systems and how people have interpreted the definition of posting_date, however, posting_date is not consistent across all entities. It may be the transaction date, the posting date, or the general ledger date.
 
 As an example, and from the perspective of someone who is not an accountant, I make sense of this situation in the following way:
 
-Say I get my paycheck on the first day of each month, and so I decide to budget my finances on a month-to-month basis. For the month of June 2018, then, my budget period would be June 1, 2018 to June 30, 2018.
+Say I get my paycheck on the first day of each month, and so I decide to budget my finances on a month-to-month basis. For the month of June 2018, then, my budget period would have been June 1, 2018 to June 30, 2018.
 
-Let's say that I went grocery shopping on June 29, but because I was lazy I didn't enter the receipt into my budget until July 1. So, the entry I made in my budget was:
+Let's say that I went grocery shopping on June 29, but that I didn't enter the receipt into my budget until July 1. So, the entry I made in my budget was:
 
 | Budget Category | Amount | Transaction Date | Posting Date |
 | --------------- | ------ | ---------------- | ------------ |
 | Groceries       | $200   | June 29, 2018    | July 1, 2018 |
 
-After entering that information, however, I realized that July 1 is the beginning of a new budget period. I needed to decide, then, whether to use June or July's budget to pay for the groceries. I decided to use June's budget, and therefore needed a way to remind my future self of the decision I made. Because the purpose of this information is to only remind me which budget period I decided to use to pay for groceries, I decided to use the last day of the budget period. Thus, seeing a date of June 30, 2018 would remind me that I paid for those groceries with June's budget. I decided to call this date the General Ledger Date.
+After entering that information, however, I realized that July 1 is the beginning of a new budget period. I needed to decide, then, whether to use June or July's budget to pay for the groceries. I decided to use June's budget, and therefore needed a way to remind my future self of the decision I made. Because the purpose of this information is to only remind me which budget period I decided to use to pay for groceries, I decided to use the last day of the budget period. Seeing a date of June 30, 2018, therefore, would remind me that I paid for those groceries with June's budget. I decided to call this date the General Ledger Date.
 
 So, the completed entry I made in my budget was:
 
@@ -263,11 +263,9 @@ So, the completed entry I made in my budget was:
 | --------------- | ------ | ---------------- | ------------ | ------------------- |
 | Groceries       | $200   | June 29, 2018    | July 1, 2018 | June 30, 2018       |
 
-Looking back at that budget entry, I know that I spent $200 on groceries on June 29, 2018 and that I paid for those groceries using money from my June budget, though I didn't enter the transaction in my budget until July 1, 2018.
+Looking back at that budget entry, I'm able to narrate what happened: I spent $200 on groceries on June 29, 2018 and I paid for those groceries using money from my June 2018 budget, though I didn't record the transaction until July 1, 2018.
 
-**The problem with the Transparency posting_date field is that the value may be the any of transaction date, posting date, or general ledger date. When analyzing the data using posting_date, therefore, you must consider the granularity of the data to be at the level of the entity's fiscal year. That is, unless you have information about the posting_date field from a specific entity that you are analyzing, you should assume that the conclusions you can come to about the data become increasingly less certain as you descend from the fiscal year to the posting_date value. For this reason, you should consider the granularity of the Transparency data to be annual unless you have specific information from the entity that lets you know otherwise, for the specific fiscal year you are analyzing.**
-
-**Therefore, we consider a posting_date that is one month prior to the start of the entity's fiscal year through six month's following the end of the entity's fiscal year to be a valid posting_date.**
+As mentioned earlier, the problem with the Transparency posting_date field is that it isn't always the posting date—it may be the transaction date or general ledger date. Therefore, you must be careful in your conclusions when analyzing the data for financial trends for periods smaller than a fiscal year. Unless you have information about what the entity submitted for the posting_date field, for the time period you are analyzing, you should **start with the assumption that the granularity of the Transparency data is annual**.
 
 # Transaction_Group Table
 
