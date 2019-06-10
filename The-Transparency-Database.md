@@ -16,7 +16,7 @@ As of July 2018, the Transparency data is stored in an Amazon Aurora MySQL datab
 * **summary**
 * **a summary table for each archived year of data** (as of December 2018, years 2009-2013)
 * **transaction**
-* **a transaction table for each archived year of data (as of December 2018, years 2009-2013)**
+* **a transaction table for each archived year of data** (as of December 2018, years 2009-2013)
 * **transaction_group**
 * **vendor**
 * **vendor_summary**
