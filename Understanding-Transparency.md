@@ -73,7 +73,7 @@ Participating entities must:
 * Submit year-end transactions (including audit adjustments) no later than six months after the entity's fiscal year end.
 * Submit W-2 employee compensation information at least once per year and within three months after the entity's fiscal year end.
 
-The CFO for each participating entity is required to make the following certification within 90 calendar days following the end of the entity's fiscal year:
+Additionally, the CFO for each participating entity is required to make the following certification within 90 calendar days following the end of the entity's fiscal year:
 
 "To the best of my knowledge and belief the transactions and information uploaded for our entity in the following time periods were complete, accurate, and in compliance with applicable statutes and policies of the Utah Transparency Advisory Board as of the data submitted. The data submitted was unaudited."
 
