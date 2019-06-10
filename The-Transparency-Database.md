@@ -238,7 +238,6 @@ The Summary Tables are not for summarizing entity information by fiscal year. Ra
 * account_number: For local governments, the Uniform Chart of Account code for the transaction; for school districts and charter schools, the Utah State Board of Education Chart of Accounts code.
   * Example Value: 500-300901-40010101
   * Notes: This account code, when populated correctly and consistently by Utah governments, makes analyzing data across entities easier than it would be otherwise. As of April 2019, however, the account_number value does not have a quality review process that ensures the field is useful.
-    * 
 
 ### Understanding posting_date
 
