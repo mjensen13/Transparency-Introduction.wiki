@@ -75,4 +75,6 @@ Participating entities must:
 
 The CFO for each participating entity is required to make the following certification within 90 calendar days following the end of the entity's fiscal year:
 
-"To the best of my knowledge and belief the transactions and information uploaded for our entity in the following time periods were complete, accurate, and in compliance with applicable statutes and policies of the Utah Transparency Advisory Board as of the data submitted. The data submitted was unaudited." 
+"To the best of my knowledge and belief the transactions and information uploaded for our entity in the following time periods were complete, accurate, and in compliance with applicable statutes and policies of the Utah Transparency Advisory Board as of the data submitted. The data submitted was unaudited."
+
+*Note: As of 2019-06-10, CFO certification of the data is a requirement that no one enforces.
