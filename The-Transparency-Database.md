@@ -187,6 +187,8 @@ The Summary Tables are not for summarizing entity information by fiscal year. Ra
   * Notes: The fiscal_year value does not always match the fiscal year of the posting_date value. This is usually the result of a local government official copying data from a previous batch and failing to update the fiscal_year value.
 * entity_trans_id: The transaction ID, as populated from the entity's general ledger system. 
   * Example Value: 3621
+  * Notes: 
+    * Duplicate entity_trans_id values are valid, due to the nature of how entities and the accounting systems they use report this information. In some instances, this value is the posting_date value as a number (e.g., posting_date 2019-08-01 becomes entity_trans_id 20190801). Thus, this field may not provide much value.
 * description: The transaction description, as provided by the entity.
   * Example Value: INTEREST ON LONG-TERM DEBT
 * ref_id: An ID supplied by the entity, indicating transactions that are related to each other (e.g., reversals or corrections).
