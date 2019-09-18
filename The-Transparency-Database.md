@@ -25,6 +25,11 @@ As of July 2018, the Transparency data is stored in an Amazon Aurora MySQL datab
 
 The most useful tables to use when analyzing the Transparency data are: batch, entity, summary tables, transaction tables, transaction_group, vendor, and vendor_summary.
 
+Please note:
+
+* Entities may be missing quarterly expense and revenue reports and annual payroll reports. Please contact the Office of the State Auditor for a copy of the most recent report of entities that are missing a quarterly or annual report.
+* Some entities in the Transparent Utah database are no longer active, meaning that they are not receiving or spending public monies. Please contact the Office of the State Auditor for a report of active entities.
+
 # Batch Table
 
 ### Table Notes
