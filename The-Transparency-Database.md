@@ -1,6 +1,6 @@
 # Introduction
 
-Transparency is a database connected to a web app that has a public face (transparent.utah.gov) and an administrative face (where local government officials log in to upload data). There are three AWS databases, two of which are mirrors (a.k.a. slaves) of the main database. The main database is what runs the public and administrative Transparency websites, and is located on the West Coast. The remaining two databases are the backup and Power User databases (both of which are on the East Coast, which is why Power Users may notice upload and processed times that are an hour or two in the future). Power Users have direct access to the Power User database (often called "the Auditor's copy"), so they don't slow down the main database with large queries.
+Transparency is an AWS database connected to a web app. The web app has a public face, transparent.utah.gov, and an administrative face, where local government officials log in to upload data. There are three AWS databases associated with Transparency, two of which are mirrors (a.k.a. slaves) of the main database. The main database runs the public and administrative Transparency websites, and is located on the West Coast. The remaining two databases are the backup and Power User databases (both of which are on the East Coast, which is why Power Users may notice upload and processed times that are an hour or two in the future). Power Users have direct access to the Power User database (often called "the Auditor's copy"), so they don't slow down the main database with large queries.
 
 As of July 2018, the Transparency data is stored in an Amazon Aurora MySQL database, which contains the following tables (Note that you may not see all of the tables listed below, as access to certain tables is restricted due to privacy and security concerns. Bolded tables are available to all power users):
 
@@ -80,6 +80,16 @@ batch contains meta-data on each non-archived file ("batch") uploaded to Transpa
 status_message: An explanation for the assigned batch status.
   + Example Value: Found invalid rows
   + Notes: This field is usually `NA`, but if there is a message it is usually tied to an INVALID batch status.
+
+# Batch_Backup Table
+
+### Table Notes
+
+The batch_backup table has the same fields as the batch table, with the following key differences:
+
+* batch_backup contains the meta-data for each archived batch.
+* batch_backup contains only the processed files (e.g., invalid and deleted files are not moved to batch_backup).
+* Batches with a "DONTDELETE" status in the batch table also appear in the batch_backup table, but with a status of "PROCESSED" (as a reminder, these are the batches that contain data for archived and non-archived fiscal years). 
 
 # Entity Table
 
