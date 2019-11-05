@@ -254,9 +254,12 @@ The Summary Tables are not for summarizing entity information by fiscal year. Ra
 * function1 - function7: For K-12 entities, the Utah State Board of Education function code.
   * Example Value:
   * Notes:
-* account_number: For local governments, the Uniform Chart of Account code for the transaction; for school districts and charter schools, the Utah State Board of Education Chart of Accounts code.
+* account_number: For local governments, values from the [Utah Office of the State Auditor's *Uniform Chart of Accounts*](https://auditor.utah.gov/local-government-2/publications/uniform-chart-of-accounts/); for school districts and charter schools, the [Utah State Board of Education's *Chart of Accounts*](https://www.schools.utah.gov/financialoperations/reporting?mid=2159&tid=3); for the State of Utah, values from the State of Utah's chart of accounts.
   * Example Value: 500-300901-40010101
-  * Notes: This account code, when populated correctly and consistently by Utah governments, makes analyzing data across entities easier than it would be otherwise. As of April 2019, however, the account_number value does not have a quality review process that ensures the field is useful.
+  * Notes: 
+    * This account code, when populated correctly and consistently by Utah governments, makes analyzing data across entities easier than it would be otherwise.
+    * The Utah State Board of Education's (USBE) Chart of Accounts changes each year. Per USBE, however, a majority of the Chart of Account values are comparable across years.
+    * As of 2019-11, Higher Education entities do not report values for `account_number`.
 
 ### Understanding posting_date
 
