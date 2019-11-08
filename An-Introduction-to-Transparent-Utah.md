@@ -1,6 +1,6 @@
 # Transparent Utah
 
-Transparent Utah, officially called the "Utah Public Finance Website," 
+Transparent Utah, officially called the "Utah Public Finance Website," was created to allow Utah taxpayers to "view, understand, and track the use of taxpayer dollars" (*[UC 63A-1-2](https://le.utah.gov/xcode/Title63A/Chapter1/63A-1-S202.html?v=C63A-1-S202_2019051420190514#)*).
 
 Transparent Utah, officially called the Utah Public Finance Website and previously referred to as Transparency, was created to increase the transparency and accountability in Utah government finance. Utah code requires Utah state and local governments to post expense, revenue, and employee compensation data to the Transparency website, for public review. This wiki contains a brief introduction to the Transparent Utah data, including a data dictionary explaining the tables and variables in the Transparent Utah database.
 
