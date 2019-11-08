@@ -1,8 +1,11 @@
 # Introduction
 
-Transparency is an AWS database connected to a web app. The web app has a public face, transparent.utah.gov, and an administrative face, where local government officials log in to upload data. There are three AWS databases associated with Transparency, two of which are mirrors (a.k.a. slaves) of the main database. The main database runs the public and administrative Transparency websites, and is located on the West Coast. The remaining two databases are the backup and Power User databases (both of which are on the East Coast, which is why Power Users may notice upload and processed times that are an hour or two in the future). Power Users have direct access to the Power User database (often called "the Auditor's copy"), so they don't slow down the main database with large queries.
-
-Currently (as of July 2018), the Transparency data is stored in an Amazon RDS database, which contains the following tables (Note that you may not see all of the tables listed below, as access to certain tables is restricted due to privacy and security concerns. Bolded tables are available to all power users):
+The Transparent Utah ecosystem consists of:
+* A web application connected to the master database, where the web app has two faces: 1) a public face ([transparent.utah.gov](https://www.utah.gov/transparency/)), and 2) an administrative face, which is where government officials log in to upload data.
+* Three AWS RDS databases, two of which are mirrors ("slaves") of the master database.
+  * The master database is located on the West Coast and the slave databases are on the East Coast.
+  * One of the slave databases, called "The Auditor's Copy," is devoted to power users in order to prevent large queries from slowing down the master database.
+* The following tables (note that you may not see all of the tables listed below, as access to certain tables is restricted due to privacy and security concerns; bolded tables are available to all power users):
 
 * admin_email
 * **batch**
