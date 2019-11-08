@@ -1,4 +1,4 @@
-Transparent Utah, officially called the "Utah Public Finance Website," was created to allow Utah taxpayers to "view, understand, and track the use of taxpayer dollars" (*[UC 63A-1-2](https://le.utah.gov/xcode/Title63A/Chapter1/63A-1-S202.html?v=C63A-1-S202_2019051420190514#)*). This purpose of this GitHub Wiki is to help power users understand the Transparent Utah data.
+Transparent Utah, officially called the "Utah Public Finance Website," was created to allow Utah taxpayers to "view, understand, and track the use of taxpayer dollars" (*[UC 63A-1-2](https://le.utah.gov/xcode/Title63A/Chapter1/63A-1-S202.html?v=C63A-1-S202_2019051420190514#)*).
 
 # Quick Reference List
 
