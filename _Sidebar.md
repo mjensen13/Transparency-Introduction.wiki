@@ -6,7 +6,7 @@
 [- Participating Entities](https://github.com/mjensen13/Transparency-Introduction/wiki/Understanding-Transparency#participating-entities)  
 [- Reporting Requirements](https://github.com/mjensen13/Transparency-Introduction/wiki/Understanding-Transparency#reporting-requirements)
 
-[The Transparency Database](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database)  
+[Data Dictionary](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database)  
 [- Introduction](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#introduction)  
 [- Batch Table](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#batch)  
 [- Entity Table](https://github.com/mjensen13/Transparency-Introduction/wiki/The-Transparency-Database#entity-table)  
