@@ -7,24 +7,24 @@ The Transparent Utah ecosystem consists of:
   * One of the slave databases, called "The Auditor's Copy," is devoted to power users in order to prevent large queries from slowing down the master database.
 * The following tables:
 
-* admin_email
-* batch
-* batch_backup
-* certification
-* cms_content
-* contact
-* entity
-* entity_admin
-* export_request
-* government_level
-* invalid_uploaded_rows
-* **summary
-  * a summary table for each archived year of data** (as of December 2018, years 2009-2013)
-* transaction
-  * a transaction table for each archived year of data** (as of December 2018, years 2009-2013)
-* transaction_group
-* vendor
-* vendor_summary
+  * admin_email
+  * batch
+  * batch_backup
+  * certification
+  * cms_content
+  * contact
+  * entity
+  * entity_admin
+  * export_request
+  * government_level
+  * invalid_uploaded_rows
+  * **summary
+    * a summary table for each archived year of data** (as of December 2018, years 2009-2013)
+  * transaction
+    * a transaction table for each archived year of data** (as of December 2018, years 2009-2013)
+  * transaction_group
+  * vendor
+  * vendor_summary
 
 The most useful tables to use when analyzing the Transparency data are: batch, entity, summary tables, transaction tables, transaction_group, vendor, and vendor_summary.
 
