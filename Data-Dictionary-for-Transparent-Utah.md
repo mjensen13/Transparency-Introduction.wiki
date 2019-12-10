@@ -5,26 +5,26 @@ The Transparent Utah ecosystem consists of:
 * Three AWS RDS databases, two of which are mirrors ("slaves") of the master database.
   * The master database is located on the West Coast and the slave databases are on the East Coast.
   * One of the slave databases, called "The Auditor's Copy," is devoted to power users in order to prevent large queries from slowing down the master database.
-* The following tables (note that you may not see all of the tables listed below, as access to certain tables is restricted due to privacy and security concerns; bolded tables are available to all power users):
+* The following tables:
 
 * admin_email
-* **batch**
+* batch
 * batch_backup
 * certification
 * cms_content
 * contact
-* **entity**
+* entity
 * entity_admin
 * export_request
 * government_level
 * invalid_uploaded_rows
-* **summary**
-* **a summary table for each archived year of data** (as of December 2018, years 2009-2013)
-* **transaction**
-* **a transaction table for each archived year of data** (as of December 2018, years 2009-2013)
-* **transaction_group**
-* **vendor**
-* **vendor_summary**
+* **summary
+  * a summary table for each archived year of data** (as of December 2018, years 2009-2013)
+* transaction
+  * a transaction table for each archived year of data** (as of December 2018, years 2009-2013)
+* transaction_group
+* vendor
+* vendor_summary
 
 The most useful tables to use when analyzing the Transparency data are: batch, entity, summary tables, transaction tables, transaction_group, vendor, and vendor_summary.
 
@@ -99,6 +99,12 @@ The batch_backup table has the same fields as the batch table, with the followin
 * batch_backup contains only the processed files (e.g., invalid and deleted files are not moved to batch_backup).
 * Batches with a "DONTDELETE" status in the batch table also appear in the batch_backup table, but with a status of "PROCESSED" (as a reminder, these are the batches that contain data for archived and non-archived fiscal years). 
 
+# Contact Table
+
+### Table Notes
+
+The Contact Table, due to the field containing email addresses, is the only table that causes Utah Interactive privacy concerns. As such, it may be masked.
+
 # Entity Table
 
 ### Table Notes
@@ -111,6 +117,7 @@ The most useful variables from this table are: id, name, govt_lvl, and fiscal_pe
   * Example Value: 623
 * name: The entity's name.
   * Example Value: West Bountiful
+  * Notes: There are a few nonsense entities in the table (e.g., "zz" and "zzz). These are test entities or records associated with a Transparency ID that is waiting to be recycled.
 * govt_lvl: The entity government type. Possible types are:
   + CITY: Cities and towns
   + COUNTY
@@ -215,8 +222,8 @@ The Summary Tables are not for summarizing entity information by fiscal year. Ra
 * type: The transaction type.
   * Example Value: 1
   * Notes: 
-    + 1 = expenses
-    + 2 = revenue
+    + 1 = expenses (note that for entities on accrual accounting, expenses are not the same thing a cash disbursements)
+    + 2 = revenue (note that for entities on accrual accounting, revenues are not the same thing a cash receipts)
     + 3 = employee compensation
     + 4 = stimulus expense
     + 5 = stimulus revenue 
@@ -263,6 +270,8 @@ The Summary Tables are not for summarizing entity information by fiscal year. Ra
     * This account code, when populated correctly and consistently by Utah governments, makes analyzing data across entities easier than it would be otherwise.
     * The Utah State Board of Education's (USBE) Chart of Accounts changes each year. Per USBE, however, a majority of the Chart of Account values are comparable across years.
     * As of 2019-11, Higher Education entities do not report values for `account_number`.
+    * The following four Interlocal entities use the USBE CoA rather than UCoA (these four entities were set up to support the associated LEAs and the associated LEAs manage the accounting for these entities): Central Utah Educational Services, Northeastern Utah Educational Services, Southeast Educational Service Center, Southwest Educational Developmental Center).
+    * Uintah Basin Technical College uses Alio (the accounting software used by many LEAs). As a result, this entity (a Higher Education entity) uses the USBE CoA. 
 
 ### Understanding posting_date
 
@@ -318,7 +327,9 @@ Each unique record gets an ID, including when an entity changes the name of the 
 
 Though the name of this table is "Vendor," it contains the name of anyone who is a payee, customer, or vendor for a transaction. This table contains all vendors, payees, and customers reported to Transparency, including those that belong to batches that have been deleted. This means that some of the vendors listed in this table are not tied to any transactions in the Transactions Tables. The Vendor_Summary Table contains the data for vendors that have not been deleted, so use Vendor_Summary to filter the data in Vendor.
 
-The name and gender of anyone whose information is private, protected, or controlled are reported as "Not Provided."
+The name and gender of anyone whose information is private, protected, or controlled are reported as "Not Provided." Entities have the option (as of 2019-12-10) to upload the name of a vendor and indicate the vendor is protected (the Protection Indicator field in the Transparency File Layout). In this instance the load job operated by Utah Interactive will replace the vendor name with "Not Provided" and not import the protected name.
+
+Entities are required to upload the vendor name and the entity vendor ID for payroll transactions, but the entity vendor ID is not required for revenue and expense transactions. Utah Interactive's load job requires the vendor name and the entity vendor ID to match a pre-existing vendor name and entity vendor ID in order to consider the vendor the same. Thus, a vendor may appear as multiple vendors in the database, or two vendors may appear as one vendor. Counting the number of records in the Vendor Table does not correspond to the number of actual vendors.
 
 ### Field Notes
 
@@ -326,6 +337,7 @@ The name and gender of anyone whose information is private, protected, or contro
   * Example Value: 1136592
 * name: The name of the vendor, payee, or customer.
   * Example Value: Centracom Interactive
+  * Sometime in 2015, the Division of Finance directed all entities to stop reporting all vendors associated with revenue transactions. Instead, entities use "Not Applicable" or "Not Provided."
 * entity_id: The entity's Transparency ID.
   * Example Value: 427
 
